@@ -1,1 +1,52 @@
-.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirigiendo...</title>
+
+    <!-- Redirección automática con meta refresh (0 segundos) -->
+    <meta http-equiv="refresh" content="0; url=https://suricataops.site">
+
+    <!-- Canonical por buenas prácticas -->
+    <link rel="canonical" href="https://suricataops.site">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: #0f172a;
+            color: #e2e8f0;
+            text-align: center;
+        }
+        .box {
+            padding: 2rem;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            background: #1e293b;
+        }
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Redirigiendo...</h1>
+        <p>Si no eres redirigido automáticamente, haz clic aquí:</p>
+        <p><a href="https://suricataops.site">suricataops.site</a></p>
+    </div>
+
+    <!-- Redirección con JavaScript como respaldo -->
+    <script>
+        window.location.replace("https://suricataops.site");
+    </script>
+</body>
+</html>
